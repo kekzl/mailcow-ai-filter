@@ -13,7 +13,7 @@ pylint>=3.0.0
 mypy>=1.8.0
 
 # Security
-bandit>=1.7.7
+bandit>=1.9.4
 
 # Type stubs for libraries
 types-PyYAML>=6.0.0
