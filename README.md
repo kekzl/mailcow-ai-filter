@@ -565,3 +565,7 @@ If this tool helped organize your inbox, consider giving it a star! ⭐
 **Made with ❤️ for the MailCow community**
 
 *Spend less time organizing email, more time reading what matters.*
+
+## Author
+
+Built by [Raph](https://github.com/kekzl), who also runs [AImeric](https://aimeric.de/?utm_source=github): online training on AI literacy, cyber security and data protection for companies (in German).
